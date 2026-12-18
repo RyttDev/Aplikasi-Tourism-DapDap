@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "548272097304",
+    "project_id": "io-github-ryttdev-dapdap-49799",
+    "storage_bucket": "io-github-ryttdev-dapdap-49799.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:548272097304:android:1cc8889f22e9b95e029b6d",
+        "android_client_info": {
+          "package_name": "io.github.ryttdev.dapdapmalaysianfooddiscoverapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDk4l29ma4ebrLlNYOIQ77ycon_rgIC6Ao"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
